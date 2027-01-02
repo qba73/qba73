@@ -26,10 +26,10 @@ systems and industrial devices.
 
 | Project | Description |
 |---------|-------------|
+| [meteo](https://github.com/qba73/meteo) | Weather forecast library for automation |
 | [inspector](https://github.com/qba73/inspector) | Kubernetes Ingress diagnostics |
 | [pkgproxy](https://github.com/qba73/pkgproxy) | CLI and REST API for pkg.go.dev |
 | [mikrus](https://github.com/qba73/mikrus) | VPS management CLI |
-| [meteo](https://github.com/qba73/meteo) | Weather data integration in Go |
 
 ## Writing and teaching
 
